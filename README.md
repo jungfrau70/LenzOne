@@ -1,8 +1,8 @@
 # LenzOne
 
-**A service-management platform for managed AKS operations.** LenzOne standardizes how operations teams take in
-requests, get approvals, execute infrastructure changes, and verify the results, and it keeps the audit evidence
-for each step.
+**An AKS operations management platform.** LenzOne discovers existing AKS clusters and onboards them into a CMDB,
+gives operators access through Azure Lighthouse, and runs cluster changes through approval-gated plan, run, and
+verify steps, keeping the audit evidence for each step.
 
 I design and build it hands-on: application code, Azure infrastructure as code, and the CI/CD pipeline.
 
@@ -38,6 +38,8 @@ flowchart LR
 
 ## Highlights
 
+- **AKS operations:** cluster discovery and CMDB onboarding, delegated operator access with Azure Lighthouse, and
+  approval-gated cluster changes with plan, run, and verify steps.
 - **Change governance:** intake → approval → execution → verification, with separation of duties and audit records.
 - **Private by default:** data services behind private endpoints; secrets read from Key Vault with managed identities.
 - **Secure delivery:** every build produces an SBOM and a vulnerability scan; production releases deploy only an
